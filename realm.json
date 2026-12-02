@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 3,
+  "dataVersion": 4,
   "entries": [
     {
       "id": "New York",
@@ -21,13 +21,15 @@
       "realms": [
         "Astra",
         "Creska",
+        "Darkon",
         "Draskov",
         "Estenmoor",
-        "Galla"
+        "Galla",
+        "Holloway"
       ],
       "extras": [
         "Hub-1",
-        "Hub-2",
+        "Hub-3",
         "Missions"
       ]
     },
