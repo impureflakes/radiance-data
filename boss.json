@@ -1,42 +1,311 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 2,
+  "dataVersion": 3,
   "entries": [
+    {
+      "id": "AETHERIS",
+      "label": "Aetheris",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": -828991878
+    },
     {
       "id": "ANUBIS",
       "label": "Anubis",
-      "playerCall": "^\\[Anubis] You will not disturb their peace, (.+)!",
+      "playerCall": "You will not disturb their peace, (?<player>.+)!",
       "spawn": {
         "x": 458,
         "y": 214,
         "z": -467
       },
       "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
       "barHash": -342545608
+    },
+    {
+      "id": "APOSTLE",
+      "label": "Apostle",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": -1329808852
+    },
+    {
+      "id": "ARCTIC_COLOSSUS",
+      "label": "Arctic Colossus",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": -1659167450
+    },
+    {
+      "id": "ASHENCLAW",
+      "label": "Ashenclaw",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": -167373510
+    },
+    {
+      "id": "ASMODEUS",
+      "label": "Asmodeus",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": -1622067598
     },
     {
       "id": "ASTAROTH",
       "label": "Astaroth",
-      "playerCall": "^\\[Astaroth] Your futile struggles are mere entertainment for the denizens of the void, (.+)",
+      "playerCall": "Your futile struggles are mere entertainment for the denizens of the void, (?<player>.+)",
       "spawn": {
         "x": 250,
         "y": 228,
         "z": 60
       },
       "model": "telos:material/boss/astaroth",
+      "radiantIsles": false,
+      "shadowlands": false,
       "barHash": -1253632898
+    },
+    {
+      "id": "AUREHOG",
+      "label": "Aurehog",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 100101,
+        "y": 113,
+        "z": 100305
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": true,
+      "shadowlands": false
+    },
+    {
+      "id": "BRAKK",
+      "label": "Brakk",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 701,
+        "y": 196,
+        "z": 128
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false
+    },
+    {
+      "id": "CHERUBIM",
+      "label": "Cherubim",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": -132588532
+    },
+    {
+      "id": "CHOJI",
+      "label": "Choji",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": -167370627
     },
     {
       "id": "CHUNGUS",
       "label": "Chungus",
-      "playerCall": "^\\[Chungus] The void strengthens me, (.+)!",
+      "playerCall": "The void strengthens me, (?<player>.+)!",
       "spawn": {
         "x": 61,
         "y": 266,
         "z": -490
       },
       "model": "telos:material/boss/chungus",
+      "radiantIsles": false,
+      "shadowlands": false,
       "barHash": -168181711
+    },
+    {
+      "id": "CLAUS",
+      "label": "Claus",
+      "playerCall": "The only sleighing happening here is YOU, (?<player>.+)!",
+      "spawn": {
+        "x": 10,
+        "y": 212,
+        "z": -118
+      },
+      "model": "telos:material/boss/claus",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": -132914311
+    },
+    {
+      "id": "COG_SENTINEL",
+      "label": "Cog Sentinel",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 100000,
+        "y": 50,
+        "z": 100000
+      },
+      "model": "telos:material/boss/cog_sentinel",
+      "radiantIsles": true,
+      "shadowlands": false,
+      "barHash": -1370503157
+    },
+    {
+      "id": "COG_STABILIZER",
+      "label": "Cog Stabilizer",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 99627,
+        "y": 45,
+        "z": 99992
+      },
+      "model": "telos:material/boss/cog_sentinel",
+      "radiantIsles": true,
+      "shadowlands": false
+    },
+    {
+      "id": "CORVACK",
+      "label": "Corvack",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": 832610318
+    },
+    {
+      "id": "DARK_CHAMPION",
+      "label": "Dark Champion",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": 2131893865
+    },
+    {
+      "id": "DEFENDER",
+      "label": "Defender",
+      "playerCall": "I stood for honor, but honor was my undoing (?<player>.+)!",
+      "spawnLine": "\\.\\.\\.",
+      "spawn": {
+        "x": 65,
+        "y": -51,
+        "z": 64
+      },
+      "model": "telos:material/boss/defender",
+      "radiantIsles": false,
+      "shadowlands": true,
+      "barHash": -1370654034
+    },
+    {
+      "id": "DEIMOS",
+      "label": "Deimos",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false
+    },
+    {
+      "id": "DRAYRUK",
+      "label": "Drayruk",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": -1659173216
+    },
+    {
+      "id": "EDDIE",
+      "label": "Eddie",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": -167372549
+    },
+    {
+      "id": "FLORA",
+      "label": "Flora",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": 291455870
     },
     {
       "id": "FREDDY",
@@ -52,191 +321,646 @@
     {
       "id": "GLUMI",
       "label": "Glumi",
-      "playerCall": "^\\[Glumi] You will not access the sacred caverns, (.+)!",
+      "playerCall": "You will not access the sacred caverns, (?<player>.+)!",
       "spawn": {
         "x": 317,
         "y": 200,
         "z": 558
       },
       "model": "telos:material/boss/glumi",
+      "radiantIsles": false,
+      "shadowlands": false,
       "barHash": -168176906
     },
     {
-      "id": "ILLARIUS",
-      "label": "Illarius",
-      "playerCall": "^\\[Illarius] Don't send me back to Loa, (.+)!",
+      "id": "GRAVESBANE",
+      "label": "Gravesbane",
+      "playerCall": "(?!)",
       "spawn": {
-        "x": 479,
-        "y": 211,
-        "z": -44
+        "x": 108,
+        "y": 171,
+        "z": 288
       },
-      "model": "telos:material/boss/illarius",
-      "barHash": 1368623635
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false
     },
     {
-      "id": "LOTIL",
-      "label": "Lotil",
-      "playerCall": "^\\[Lotil] You will NOT take my symbolic shield away from me, (.+)!",
+      "id": "GRIMLEAF",
+      "label": "Grimleaf",
+      "playerCall": "(?!)",
       "spawn": {
-        "x": -138,
-        "y": 223,
-        "z": 17
+        "x": -292,
+        "y": 202,
+        "z": -63
       },
-      "model": "telos:material/boss/lotil",
-      "barHash": -1254008649
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false
     },
     {
-      "id": "OOZUL",
-      "label": "Oozul",
-      "playerCall": "^\\[Oozul] Don't expose mortals such as (.+) to Chronos!",
+      "id": "HELLMESH",
+      "label": "Hellmesh",
+      "playerCall": "(?!)",
       "spawn": {
-        "x": -424,
-        "y": 205,
-        "z": 91
+        "x": 222,
+        "y": 217,
+        "z": -39
       },
-      "model": "telos:material/boss/oozul"
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false
     },
     {
-      "id": "TIDOL",
-      "label": "Tidol",
-      "playerCall": "^\\[Tidol] Face my trident, (.+)!",
+      "id": "HEPTAVIUS",
+      "label": "Heptavius",
+      "playerCall": "(?!)",
       "spawn": {
-        "x": -543,
-        "y": 199,
-        "z": 364
+        "x": 0,
+        "y": 0,
+        "z": 0
       },
-      "model": "telos:material/boss/tidol",
-      "barHash": 1368934038
-    },
-    {
-      "id": "VALUS",
-      "label": "Valus",
-      "playerCall": "^\\[Valus] You are not worthy of joining our worship, (.+)!",
-      "spawn": {
-        "x": 35,
-        "y": 220,
-        "z": 307
-      },
-      "model": "telos:material/boss/valus",
-      "barHash": -1622056066
-    },
-    {
-      "id": "HOLLOWBANE",
-      "label": "Hollowbane",
-      "playerCall": "^\\[Hollowbane] Hollow is your fate, as it is mine (.+)!",
-      "spawn": {
-        "x": 233,
-        "y": 200,
-        "z": 703
-      },
-      "model": "telos:material/boss/hollowbane",
-      "barHash": 832510374
-    },
-    {
-      "id": "CLAUS",
-      "label": "Claus",
-      "playerCall": "^\\[Claus] The only sleighing happening here is YOU, (.+)!",
-      "spawn": {
-        "x": 10,
-        "y": 222,
-        "z": -122
-      },
-      "model": "telos:material/boss/claus",
-      "barHash": -1048713371
-    },
-    {
-      "id": "RAPHAEL",
-      "label": "Raphael",
-      "playerCall": "^\\[Raphael] .+",
-      "spawn": {
-        "x": -15,
-        "y": 243,
-        "z": 88
-      },
-      "model": "telos:material/pet/onyx",
-      "barHash": 254038329
-    },
-    {
-      "id": "DEFENDER",
-      "label": "Defender",
-      "playerCall": "^\\[Defender] I stood for honor, but honor was my undoing (.+)!",
-      "spawn": {
-        "x": 65,
-        "y": -51,
-        "z": 64
-      },
-      "model": "telos:material/boss/defender",
-      "barHash": -1370654034
-    },
-    {
-      "id": "REAPER",
-      "label": "Reaper",
-      "playerCall": "^\\[Reaper] We never knew what fate had in store for us, (.+). And yet, dead men tell no tales.",
-      "spawnLine": "^\\[Reaper] The spectres watch closely\\.",
-      "defeatLine": "^\\[Reaper] So we shall persist in spirit\\.",
-      "spawn": {
-        "x": 22,
-        "y": -47,
-        "z": 323
-      },
-      "model": "telos:material/boss/reaper",
-      "shadowlands": true,
-      "barHash": -1370654995
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": -1659169372
     },
     {
       "id": "HERALD",
       "label": "Herald",
-      "playerCall": "^\\[Herald] The flames cast deep shadows, (.+). There’s a tragic tale within them, growing darker the further you stray.",
-      "spawnLine": "^\\[Herald] The torch burns bright\\.",
-      "defeatLine": "^\\[Herald] Never let go of the light\\.",
+      "playerCall": "The flames cast deep shadows, (?<player>.+)\\. There’s a tragic tale within them, growing darker the further you stray\\.",
+      "spawnLine": "The torch burns bright\\.",
+      "defeatLine": "Never let go of the light\\.",
       "spawn": {
         "x": 148,
         "y": -47,
         "z": -176
       },
       "model": "telos:material/boss/herald",
+      "radiantIsles": false,
       "shadowlands": true,
       "barHash": -1370655956
     },
     {
+      "id": "HIEROPHANT",
+      "label": "Hierophant",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": -1329807891
+    },
+    {
+      "id": "HOLLOWBANE",
+      "label": "Hollowbane",
+      "playerCall": "Hollow is your fate, as it is mine (?<player>.+)!",
+      "spawn": {
+        "x": 233,
+        "y": 200,
+        "z": 703
+      },
+      "model": "telos:material/boss/hollowbane",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": 832510374
+    },
+    {
+      "id": "ILLARIUS",
+      "label": "Illarius",
+      "playerCall": "Don't send me back to Loa, (?<player>.+)!",
+      "spawn": {
+        "x": 479,
+        "y": 211,
+        "z": -44
+      },
+      "model": "telos:material/boss/illarius",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": 1368623635
+    },
+    {
+      "id": "KAIROS",
+      "label": "Kairos",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": 290925398
+    },
+    {
+      "id": "KHUFU",
+      "label": "Khufu",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": 230865898
+    },
+    {
+      "id": "KURVAROS",
+      "label": "Kurvaros",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": -342534076
+    },
+    {
+      "id": "LOA",
+      "label": "Loa",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": -1382454635
+    },
+    {
+      "id": "LOTIL",
+      "label": "Lotil",
+      "playerCall": "You will NOT take my symbolic shield away from me, (?<player>.+)!",
+      "spawn": {
+        "x": -138,
+        "y": 223,
+        "z": 17
+      },
+      "model": "telos:material/boss/lotil",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": -1254008649
+    },
+    {
+      "id": "LUNA",
+      "label": "Luna",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 100408,
+        "y": 103,
+        "z": 100030
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": true,
+      "shadowlands": false
+    },
+    {
+      "id": "MAGNUS",
+      "label": "Magnus",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": -1659166489
+    },
+    {
+      "id": "MALFAS",
+      "label": "Malfas",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": -1019671711
+    },
+    {
+      "id": "MALTHAR",
+      "label": "Malthar",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": 1420701227
+    },
+    {
+      "id": "MIRAJ",
+      "label": "Miraj",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": -973820290
+    },
+    {
+      "id": "NEBULA",
+      "label": "Nebula",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": -829226362
+    },
+    {
+      "id": "NOCS",
+      "label": "Nocs",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": -60,
+        "y": 215,
+        "z": 37
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false
+    },
+    {
+      "id": "OBLIVION",
+      "label": "Oblivion",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": -77383762
+    },
+    {
+      "id": "OMNIPOTENT",
+      "label": "Omnipotent",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": -1254007688
+    },
+    {
+      "id": "OOG",
+      "label": "Oog",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": -1659168411
+    },
+    {
+      "id": "OOZUL",
+      "label": "Oozul",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": -424,
+        "y": 205,
+        "z": 91
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": -1907114029
+    },
+    {
+      "id": "OPHANIM",
+      "label": "Ophanim",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": -132585649
+    },
+    {
+      "id": "PRISMARA",
+      "label": "Prismara",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": -708336010
+    },
+    {
+      "id": "PYRO",
+      "label": "Pyro",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": -1253198526
+    },
+    {
+      "id": "RAPHAEL",
+      "label": "Raphael",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": -15,
+        "y": 243,
+        "z": 88
+      },
+      "model": "telos:material/pet/onyx",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": 254038329
+    },
+    {
+      "id": "REAPER",
+      "label": "Reaper",
+      "playerCall": "We never knew what fate had in store for us, (?<player>.+)\\. And yet, dead men tell no tales\\.",
+      "spawnLine": "The spectres watch closely\\.",
+      "defeatLine": "So we shall persist in spirit\\.",
+      "spawn": {
+        "x": 22,
+        "y": -47,
+        "z": 323
+      },
+      "model": "telos:material/boss/reaper",
+      "radiantIsles": false,
+      "shadowlands": true,
+      "barHash": -1370654995
+    },
+    {
+      "id": "SERAPHIM",
+      "label": "Seraphim",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": -1643406096
+    },
+    {
+      "id": "SILEX",
+      "label": "Silex",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": -1643392642
+    },
+    {
+      "id": "SOLARFLARE",
+      "label": "Solarflare",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": 1824190226
+    },
+    {
+      "id": "SYLVARIS",
+      "label": "Sylvaris",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": 230903377
+    },
+    {
+      "id": "THALASSAR",
+      "label": "Thalassar",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": -1621744702
+    },
+    {
+      "id": "THALOR",
+      "label": "Thalor",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": -1621485232
+    },
+    {
+      "id": "TIDOL",
+      "label": "Tidol",
+      "playerCall": "Face my trident, (?<player>.+)!",
+      "spawn": {
+        "x": -543,
+        "y": 199,
+        "z": 364
+      },
+      "model": "telos:material/boss/tidol",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": 1368934038
+    },
+    {
+      "id": "TRUE_OPHAN",
+      "label": "True Ophan",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": -132915272
+    },
+    {
+      "id": "TRUE_SERAPH",
+      "label": "True Seraph",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": -1643245609
+    },
+    {
+      "id": "UNREST",
+      "label": "Unrest",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": 1301379752
+    },
+    {
+      "id": "VALERION",
+      "label": "Valerion",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": -132746136
+    },
+    {
+      "id": "VALUS",
+      "label": "Valus",
+      "playerCall": "You are not worthy of joining our worship, (?<player>.+)!",
+      "spawn": {
+        "x": 35,
+        "y": 220,
+        "z": 307
+      },
+      "model": "telos:material/boss/valus",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": -1622056066
+    },
+    {
+      "id": "VOIDED_OMNIPOTENT",
+      "label": "Voided Omnipotent",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": -99365,
+        "y": 144,
+        "z": -99660
+      },
+      "model": "telos:material/boss/tenebris_portal",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": -1253581965
+    },
+    {
+      "id": "VUDU",
+      "label": "Vudu",
+      "playerCall": "(?!)",
+      "spawn": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false
+    },
+    {
       "id": "WARDEN",
       "label": "Warden",
-      "playerCall": "^\\[Warden] Look at it, (.+). This battle standard is all I have left to honour my fallen brethren.",
-      "spawnLine": "^\\[Warden] The flag flies once more\\.",
-      "defeatLine": "^\\[Warden] Remember us, warriors\\.",
+      "playerCall": "Look at it, (?<player>.+)\\. This battle standard is all I have left to honour my fallen brethren\\.",
+      "spawnLine": "The flag flies once more\\.",
+      "defeatLine": "Remember us, warriors\\.",
       "spawn": {
         "x": -125,
         "y": -46,
         "z": -122
       },
       "model": "telos:material/boss/warden",
+      "radiantIsles": false,
       "shadowlands": true,
       "barHash": -1370656917
     },
     {
-      "id": "COG_SENTINEL",
-      "label": "Cog Sentinel",
-      "playerCall": "^\\[Cog Sentinel] .+",
-      "spawn": {
-        "x": 100000,
-        "y": 50,
-        "z": 100000
-      },
-      "model": "telos:material/boss/cog_sentinel",
-      "radiantIsles": true,
-      "barHash": -1370503157
-    },
-    {
-      "id": "COG_STABILIZER",
-      "label": "Cog Stabilizer",
-      "playerCall": "^\\[Cog Stabilizer] .+",
+      "id": "ZHUM",
+      "label": "Zhum",
+      "playerCall": "(?!)",
       "spawn": {
         "x": 0,
         "y": 0,
         "z": 0
       },
-      "model": "meowza:boss/cog_stabilizer",
-      "radiantIsles": true
+      "model": "telos:material/boss/anubis",
+      "radiantIsles": false,
+      "shadowlands": false,
+      "barHash": -1381648356
     }
   ]
 }
