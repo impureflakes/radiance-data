@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": 1,
+  "divisors": [
+    { "tier": "irradiated", "divisor": 50 },
+    { "tier": "gilded", "divisor": 40 },
+    { "tier": "default", "divisor": 30 }
+  ]
+}

@@ -1,0 +1,4915 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": 1,
+  "defaultPortalSeconds": 30,
+  "skip": [],
+  "emptyRegions": [
+    "Voided Abyss"
+  ],
+  "menuLines": {
+    "aliveText": "This boss is alive",
+    "defeatedText": "This boss has been defeated",
+    "notSpawnedText": "This boss has not spawned",
+    "waitingTexts": [
+      "not spawned",
+      "hasn't",
+      "invulnerable"
+    ]
+  },
+  "bosses": [
+    {
+      "id": "brakk",
+      "label": "Brakk",
+      "zone": "",
+      "dungeon": "",
+      "icon": "",
+      "spawns": [
+        {
+          "x": 701,
+          "y": 196,
+          "z": 128
+        },
+        {
+          "x": 532,
+          "y": 197,
+          "z": 644
+        },
+        {
+          "x": -406,
+          "y": 196,
+          "z": 498
+        },
+        {
+          "x": -571,
+          "y": 196,
+          "z": -303
+        },
+        {
+          "x": -445,
+          "y": 196,
+          "z": -469
+        }
+      ],
+      "plate": "",
+      "barHashes": [],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Krakatoa",
+          "model": "telos:ability/bomb/ut-krakatoa",
+          "rate": 33.0,
+          "tier": "irradiated",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Diver's Plating",
+          "model": "telos:armour/heavy/chestplate/ut-diver",
+          "rate": 33.0,
+          "tier": "irradiated",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "grimleaf",
+      "label": "Grimleaf",
+      "zone": "",
+      "dungeon": "",
+      "icon": "",
+      "spawns": [
+        {
+          "x": -292,
+          "y": 202,
+          "z": -63
+        },
+        {
+          "x": -287,
+          "y": 204,
+          "z": 315
+        },
+        {
+          "x": 439,
+          "y": 203,
+          "z": 301
+        },
+        {
+          "x": 432,
+          "y": 201,
+          "z": 230
+        },
+        {
+          "x": 570,
+          "y": 205,
+          "z": -134
+        }
+      ],
+      "plate": "",
+      "barHashes": [],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Leafal Star",
+          "model": "",
+          "rate": 33.0,
+          "tier": "irradiated",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Rooted Identity",
+          "model": "telos:armour/light/helmet/ut-rooted",
+          "rate": 33.0,
+          "tier": "irradiated",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "hellmesh",
+      "label": "Hellmesh",
+      "zone": "",
+      "dungeon": "",
+      "icon": "",
+      "spawns": [
+        {
+          "x": 222,
+          "y": 217,
+          "z": -39
+        },
+        {
+          "x": 134,
+          "y": 216,
+          "z": -13
+        }
+      ],
+      "plate": "",
+      "barHashes": [],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": true,
+      "killTexts": [
+        "FORCE INITIATING SLEEP CYCLE"
+      ],
+      "drops": [
+        {
+          "item": "Chain Combustion",
+          "model": "telos:weapon/sword/ut-chain",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Star Striker's",
+          "model": "telos:armour/magical/boots/ut-star",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "nocs",
+      "label": "Nocs",
+      "zone": "",
+      "dungeon": "",
+      "icon": "",
+      "spawns": [
+        {
+          "x": -60,
+          "y": 215,
+          "z": 37
+        },
+        {
+          "x": -111,
+          "y": 211,
+          "z": 99
+        }
+      ],
+      "plate": "",
+      "barHashes": [],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Icy Grasp",
+          "model": "telos:weapon/katana/ut-grasp",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Frozen Bearhide",
+          "model": "telos:armour/light/chestplate/ut-bearhide",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "gravesbane",
+      "label": "Gravesbane",
+      "zone": "",
+      "dungeon": "",
+      "icon": "",
+      "spawns": [
+        {
+          "x": 108,
+          "y": 171,
+          "z": 288
+        },
+        {
+          "x": -103,
+          "y": 169,
+          "z": 334
+        }
+      ],
+      "plate": "",
+      "barHashes": [],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Gravedigger's Shovel",
+          "model": "telos:weapon/dagger/ut-gravedigger",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Spiker's Greaves",
+          "model": "telos:armour/heavy/leggings/ut-spiker",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "chungus",
+      "label": "Chungus",
+      "zone": "",
+      "dungeon": "",
+      "icon": "telos:material/boss/chungus",
+      "spawns": [
+        {
+          "x": 61,
+          "y": 266,
+          "z": -490
+        }
+      ],
+      "plate": "",
+      "barHashes": [
+        -168181711
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "tracker": {
+        "playerCall": "The void strengthens me, (?<player>.+)!",
+        "spawnLine": "",
+        "defeatLine": "",
+        "idle": false,
+        "portalSeconds": 0,
+        "progress": false,
+        "waypoints": [],
+        "counterLine": "",
+        "countFrom": [],
+        "counterMax": 0,
+        "readyText": "",
+        "readyLine": "",
+        "menuName": "",
+        "downLine": ""
+      },
+      "drops": [
+        {
+          "item": "Carrot On A Stick",
+          "model": "telos:weapon/katana/ut-carrot",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Spring Seasoned Skull",
+          "model": "telos:ability/skull/ut-spring",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Trap Of Eggsellence",
+          "model": "telos:ability/trap/ut-eggsellence",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "illarius",
+      "label": "Illarius",
+      "zone": "",
+      "dungeon": "",
+      "icon": "telos:material/boss/illarius",
+      "spawns": [
+        {
+          "x": 479,
+          "y": 211,
+          "z": -44
+        }
+      ],
+      "plate": "",
+      "barHashes": [
+        1368623635
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "tracker": {
+        "playerCall": "Don't send me back to Loa, (?<player>.+)!",
+        "spawnLine": "",
+        "defeatLine": "",
+        "idle": false,
+        "portalSeconds": 0,
+        "progress": false,
+        "waypoints": [],
+        "counterLine": "",
+        "countFrom": [],
+        "counterMax": 0,
+        "readyText": "",
+        "readyLine": "",
+        "menuName": "",
+        "downLine": ""
+      },
+      "drops": [
+        {
+          "item": "Bow Of The Forest",
+          "model": "telos:weapon/bow/ut-forest",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Branch Of Yggdrasil",
+          "model": "telos:weapon/sceptre/ut-branch",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Cursed Brigadine",
+          "model": "telos:armour/light/chestplate/ut-brigadine",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "astaroth",
+      "label": "Astaroth",
+      "zone": "",
+      "dungeon": "",
+      "icon": "telos:material/boss/astaroth",
+      "spawns": [
+        {
+          "x": 250,
+          "y": 228,
+          "z": 60
+        }
+      ],
+      "plate": "",
+      "barHashes": [
+        -1253632898
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "tracker": {
+        "playerCall": "Your futile struggles are mere entertainment for the denizens of the void, (?<player>.+)",
+        "spawnLine": "",
+        "defeatLine": "",
+        "idle": false,
+        "portalSeconds": 0,
+        "progress": false,
+        "waypoints": [],
+        "counterLine": "",
+        "countFrom": [],
+        "counterMax": 0,
+        "readyText": "",
+        "readyLine": "",
+        "menuName": "",
+        "downLine": ""
+      },
+      "drops": [
+        {
+          "item": "Dirk Of Conflict",
+          "model": "telos:weapon/dagger/ut-conflict",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Orb Of Conflict",
+          "model": "telos:ability/orb/ut-conflict",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Kunai Of Conflict",
+          "model": "telos:ability/kunai/ut-conflict",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "glumi",
+      "label": "Glumi",
+      "zone": "",
+      "dungeon": "",
+      "icon": "telos:material/boss/glumi",
+      "spawns": [
+        {
+          "x": 317,
+          "y": 200,
+          "z": 558
+        }
+      ],
+      "plate": "",
+      "barHashes": [
+        -168176906
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "tracker": {
+        "playerCall": "You will not access the sacred caverns, (?<player>.+)!",
+        "spawnLine": "",
+        "defeatLine": "",
+        "idle": false,
+        "portalSeconds": 0,
+        "progress": false,
+        "waypoints": [],
+        "counterLine": "",
+        "countFrom": [],
+        "counterMax": 0,
+        "readyText": "",
+        "readyLine": "",
+        "menuName": "",
+        "downLine": ""
+      },
+      "drops": [
+        {
+          "item": "Crystal Poison",
+          "model": "telos:ability/poison/ut-crystal",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Crystal Kunai",
+          "model": "telos:ability/kunai/ut-crystal",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Crystal Gumboots",
+          "model": "telos:armour/light/boots/ut-gumboots",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "lotil",
+      "label": "Lotil",
+      "zone": "",
+      "dungeon": "",
+      "icon": "telos:material/boss/lotil",
+      "spawns": [
+        {
+          "x": -138,
+          "y": 223,
+          "z": 17
+        }
+      ],
+      "plate": "",
+      "barHashes": [
+        -1254008649
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "tracker": {
+        "playerCall": "You will NOT take my symbolic shield away from me, (?<player>.+)!",
+        "spawnLine": "",
+        "defeatLine": "",
+        "idle": false,
+        "portalSeconds": 0,
+        "progress": false,
+        "waypoints": [],
+        "counterLine": "",
+        "countFrom": [],
+        "counterMax": 0,
+        "readyText": "",
+        "readyLine": "",
+        "menuName": "",
+        "downLine": ""
+      },
+      "drops": [
+        {
+          "item": "Shield Of Ogmur",
+          "model": "telos:ability/shield/ut-ogmur",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Cloak Of The Warlord",
+          "model": "telos:ability/cloak/ut-warlord",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Star Of Validation",
+          "model": "telos:ability/star/ut-validation",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "tidol",
+      "label": "Tidol",
+      "zone": "",
+      "dungeon": "",
+      "icon": "telos:material/boss/tidol",
+      "spawns": [
+        {
+          "x": -543,
+          "y": 199,
+          "z": 364
+        }
+      ],
+      "plate": "",
+      "barHashes": [
+        1368934038
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "tracker": {
+        "playerCall": "Face my trident, (?<player>.+)!",
+        "spawnLine": "",
+        "defeatLine": "",
+        "idle": false,
+        "portalSeconds": 0,
+        "progress": false,
+        "waypoints": [],
+        "counterLine": "",
+        "countFrom": [],
+        "counterMax": 0,
+        "readyText": "",
+        "readyLine": "",
+        "menuName": "",
+        "downLine": ""
+      },
+      "drops": [
+        {
+          "item": "Emblem Of The Juggernaut",
+          "model": "telos:ability/emblem/ut-juggernaut",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Chief's Crown",
+          "model": "telos:armour/magical/helmet/ut-chief",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Greaves Of The Juggernaut",
+          "model": "telos:armour/heavy/leggings/ut-crayfish",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "valus",
+      "label": "Valus",
+      "zone": "",
+      "dungeon": "",
+      "icon": "telos:material/boss/valus",
+      "spawns": [
+        {
+          "x": 35,
+          "y": 220,
+          "z": 307
+        }
+      ],
+      "plate": "",
+      "barHashes": [
+        -1622056066
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "tracker": {
+        "playerCall": "You are not worthy of joining our worship, (?<player>.+)!",
+        "spawnLine": "",
+        "defeatLine": "",
+        "idle": false,
+        "portalSeconds": 0,
+        "progress": false,
+        "waypoints": [],
+        "counterLine": "",
+        "countFrom": [],
+        "counterMax": 0,
+        "readyText": "",
+        "readyLine": "",
+        "menuName": "",
+        "downLine": ""
+      },
+      "drops": [
+        {
+          "item": "Ghastly Howl",
+          "model": "telos:weapon/sword/ut-howl",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Cloak Of Bloody Surprises",
+          "model": "telos:ability/cloak/ut-bloody",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Spooky Sandals",
+          "model": "telos:armour/light/boots/ut-spooky",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "anubis",
+      "label": "Anubis",
+      "zone": "",
+      "dungeon": "",
+      "icon": "telos:material/boss/anubis",
+      "spawns": [
+        {
+          "x": 458,
+          "y": 214,
+          "z": -467
+        }
+      ],
+      "plate": "",
+      "barHashes": [
+        -342545608
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "tracker": {
+        "playerCall": "You will not disturb their peace, (?<player>.+)!",
+        "spawnLine": "",
+        "defeatLine": "",
+        "idle": false,
+        "portalSeconds": 0,
+        "progress": false,
+        "waypoints": [],
+        "counterLine": "",
+        "countFrom": [],
+        "counterMax": 0,
+        "readyText": "",
+        "readyLine": "",
+        "menuName": "",
+        "downLine": ""
+      },
+      "drops": [
+        {
+          "item": "Anubis Staff",
+          "model": "telos:weapon/staff/ut-anubis",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Jewel Of The Nile",
+          "model": "telos:ability/jewel/ut-nile",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Face Of The Hound",
+          "model": "telos:armour/heavy/helmet/ut-hound",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "hollowbane",
+      "label": "Hollowbane",
+      "zone": "",
+      "dungeon": "",
+      "icon": "telos:material/boss/hollowbane",
+      "spawns": [
+        {
+          "x": 233,
+          "y": 200,
+          "z": 703
+        },
+        {
+          "x": 231,
+          "y": 43,
+          "z": 696
+        }
+      ],
+      "plate": "",
+      "barHashes": [
+        -1240191621,
+        832510374
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "tracker": {
+        "playerCall": "Hollow is your fate, as it is mine (?<player>.+)!",
+        "spawnLine": "",
+        "defeatLine": "",
+        "idle": false,
+        "portalSeconds": 0,
+        "progress": false,
+        "waypoints": [],
+        "counterLine": "",
+        "countFrom": [],
+        "counterMax": 0,
+        "readyText": "",
+        "readyLine": "",
+        "menuName": "",
+        "downLine": ""
+      },
+      "drops": [
+        {
+          "item": "Dreadsnatcher",
+          "model": "telos:mount/dreadsnatcher",
+          "rate": 0.2,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Bramble Bow Skin",
+          "model": "telos:skin/hallowed_bow",
+          "rate": 0.1,
+          "tier": "halloween",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Dirk Of Horrors Skin",
+          "model": "telos:skin/hallowed_dagger",
+          "rate": 0.1,
+          "tier": "halloween",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Sceptre Of Soulbound Terror Skin",
+          "model": "telos:skin/hallowed_sceptre",
+          "rate": 0.1,
+          "tier": "halloween",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Kunai Of Cursed Souls Skin",
+          "model": "telos:skin/hallowed_kunai",
+          "rate": 0.1,
+          "tier": "halloween",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Eye Of Confliction Skin",
+          "model": "telos:skin/hallowed_orb",
+          "rate": 0.1,
+          "tier": "halloween",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Hollow's Harvest Skin",
+          "model": "telos:skin/hallowed_scripture",
+          "rate": 0.1,
+          "tier": "halloween",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Solar Eclipse Staff Skin",
+          "model": "telos:skin/hallowed_staff",
+          "rate": 0.1,
+          "tier": "halloween",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "claus",
+      "label": "Claus",
+      "zone": "",
+      "dungeon": "",
+      "icon": "telos:material/boss/claus",
+      "spawns": [
+        {
+          "x": 10,
+          "y": 212,
+          "z": -118
+        }
+      ],
+      "plate": "",
+      "barHashes": [
+        -132914311
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "tracker": {
+        "playerCall": "The only sleighing happening here is YOU, (?<player>.+)!",
+        "spawnLine": "",
+        "defeatLine": "",
+        "idle": false,
+        "portalSeconds": 0,
+        "progress": false,
+        "waypoints": [],
+        "counterLine": "",
+        "countFrom": [],
+        "counterMax": 0,
+        "readyText": "",
+        "readyLine": "",
+        "menuName": "",
+        "downLine": ""
+      },
+      "drops": [
+        {
+          "item": "Hollywyrm",
+          "model": "telos:mount/hollywyrm",
+          "rate": 0.2,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Evergreen Bow Skin",
+          "model": "telos:skin/splendor_bow",
+          "rate": 0.1,
+          "tier": "christmas",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Ice Encased Katana Skin",
+          "model": "telos:skin/splendor_katana",
+          "rate": 0.1,
+          "tier": "christmas",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Yuletide Wyrmskin Skin",
+          "model": "telos:skin/splendor_magical_chestplate",
+          "rate": 0.1,
+          "tier": "christmas",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Giftwrap Venom Skin",
+          "model": "telos:skin/splendor_poison",
+          "rate": 0.1,
+          "tier": "christmas",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Scripture Of Snow Skin",
+          "model": "telos:skin/splendor_scripture",
+          "rate": 0.1,
+          "tier": "christmas",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Star Of Christmas Skin",
+          "model": "telos:skin/splendor_star",
+          "rate": 0.1,
+          "tier": "christmas",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Sharpened Candy Cane Skin",
+          "model": "telos:skin/splendor_sword",
+          "rate": 0.1,
+          "tier": "christmas",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Gingerbread Shield Skin",
+          "model": "telos:skin/splendor_shield",
+          "rate": 0.1,
+          "tier": "christmas",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "luna",
+      "label": "Luna",
+      "zone": "Radiant Isles",
+      "dungeon": "",
+      "icon": "",
+      "spawns": [
+        {
+          "x": 100408,
+          "y": 103,
+          "z": 100030
+        },
+        {
+          "x": 100228,
+          "y": 115,
+          "z": 100131
+        },
+        {
+          "x": 99798,
+          "y": 9,
+          "z": 99718
+        },
+        {
+          "x": 99567,
+          "y": 69,
+          "z": 100013
+        }
+      ],
+      "plate": "",
+      "barHashes": [],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Lunar Hood",
+          "model": "telos:armour/magical/helmet/ut-lunar",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Jewel Of The Aether",
+          "model": "telos:ability/jewel/ut-aether",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "aurehog",
+      "label": "Aurehog",
+      "zone": "Radiant Isles",
+      "dungeon": "",
+      "icon": "",
+      "spawns": [
+        {
+          "x": 100101,
+          "y": 113,
+          "z": 100305
+        },
+        {
+          "x": 99884,
+          "y": 200,
+          "z": 100330
+        },
+        {
+          "x": 99911,
+          "y": 194,
+          "z": 99586
+        },
+        {
+          "x": 100102,
+          "y": 64,
+          "z": 99646
+        }
+      ],
+      "plate": "",
+      "barHashes": [],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Soulfire Sandals",
+          "model": "telos:armour/light/boots/ut-soulfire",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Star Of Shimmering Light",
+          "model": "telos:ability/star/ut-light",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "cogsentinel",
+      "label": "Cog Sentinel",
+      "zone": "Radiant Isles",
+      "dungeon": "",
+      "icon": "telos:material/boss/cog_sentinel",
+      "spawns": [
+        {
+          "x": 100000,
+          "y": 50,
+          "z": 100000
+        }
+      ],
+      "plate": "",
+      "barHashes": [
+        -1370503157
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "tracker": {
+        "playerCall": "",
+        "spawnLine": "",
+        "defeatLine": "",
+        "idle": true,
+        "portalSeconds": 60,
+        "progress": false,
+        "waypoints": [
+          {
+            "name": "Cog Stabilizer (1)",
+            "x": 99627,
+            "y": 45,
+            "z": 99992
+          },
+          {
+            "name": "Cog Stabilizer (2)",
+            "x": 99649,
+            "y": 129,
+            "z": 100180
+          },
+          {
+            "name": "Cog Stabilizer (3)",
+            "x": 99934,
+            "y": 167,
+            "z": 100313
+          },
+          {
+            "name": "Cog Stabilizer (4)",
+            "x": 100027,
+            "y": 71,
+            "z": 100211
+          },
+          {
+            "name": "Cog Stabilizer (5)",
+            "x": 100163,
+            "y": 114,
+            "z": 100110
+          },
+          {
+            "name": "Cog Stabilizer (6)",
+            "x": 100427,
+            "y": 49,
+            "z": 99959
+          },
+          {
+            "name": "Cog Stabilizer (7)",
+            "x": 100074,
+            "y": 48,
+            "z": 99716
+          },
+          {
+            "name": "Cog Stabilizer (8)",
+            "x": 99867,
+            "y": 142,
+            "z": 99594
+          },
+          {
+            "name": "Cog Stabilizer (9)",
+            "x": 99703,
+            "y": 65,
+            "z": 99730
+          },
+          {
+            "name": "Cog Stabilizer (10)",
+            "x": 99806,
+            "y": 9,
+            "z": 99869
+          }
+        ],
+        "counterLine": "\\((?<n>\\d+)/(?<max>\\d+)\\) Cog Stabilisers destroyed",
+        "countFrom": [],
+        "counterMax": 0,
+        "readyText": "Vulnerable",
+        "readyLine": "",
+        "menuName": "",
+        "downLine": "A tear in reality reveals the entrance to a hidden sanctuary.?"
+      },
+      "drops": [
+        {
+          "item": "Engineer's Blueprint",
+          "model": "telos:ability/skull/ut-engineer",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Cogwheel Shield",
+          "model": "telos:ability/shield/ut-cogwheel",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Master's Key",
+          "model": "telos:ability/kunai/ut-key",
+          "rate": 0.8,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "oozul",
+      "label": "Oozul",
+      "zone": "",
+      "dungeon": "",
+      "icon": "",
+      "spawns": [
+        {
+          "x": -424,
+          "y": 205,
+          "z": 91
+        }
+      ],
+      "plate": "",
+      "barHashes": [
+        -1907114029
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Skull Shaped Slime",
+          "model": "telos:ability/skull/ut-slime",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Sacrificial Vow",
+          "model": "telos:armour/heavy/helmet/ut-vow",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "vudu",
+      "label": "Vudu",
+      "zone": "",
+      "dungeon": "",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Sharp Pain",
+          "model": "telos:weapon/staff/ut-sharp",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Screech Of Silence",
+          "model": "telos:weapon/sceptre/ut-silence",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "warden",
+      "label": "Warden",
+      "zone": "Shadowlands",
+      "dungeon": "",
+      "icon": "telos:material/boss/warden",
+      "spawns": [
+        {
+          "x": -125,
+          "y": -46,
+          "z": -122
+        }
+      ],
+      "plate": "Fallen Warden",
+      "barHashes": [
+        -1370656917
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "tracker": {
+        "playerCall": "Look at it, (?<player>.+)\\. This battle standard is all I have left to honour my fallen brethren\\.",
+        "spawnLine": "The flag flies once more\\.",
+        "defeatLine": "Remember us, warriors\\.",
+        "idle": true,
+        "portalSeconds": 0,
+        "progress": false,
+        "waypoints": [],
+        "counterLine": "",
+        "countFrom": [],
+        "counterMax": 0,
+        "readyText": "",
+        "readyLine": "",
+        "menuName": "",
+        "downLine": ""
+      },
+      "drops": [
+        {
+          "item": "Warden's Faceguard",
+          "model": "telos:armour/heavy/helmet/ut-faceguard",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Warden's Garment",
+          "model": "telos:armour/magical/chestplate/ut-garment",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Dawnbringer",
+          "model": "telos:weapon/katana/ut-dawnbringer",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "herald",
+      "label": "Herald",
+      "zone": "Shadowlands",
+      "dungeon": "",
+      "icon": "telos:material/boss/herald",
+      "spawns": [
+        {
+          "x": 148,
+          "y": -47,
+          "z": -176
+        }
+      ],
+      "plate": "Fallen Herald",
+      "barHashes": [
+        -1370655956
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "tracker": {
+        "playerCall": "The flames cast deep shadows, (?<player>.+)\\. There’s a tragic tale within them, growing darker the further you stray\\.",
+        "spawnLine": "The torch burns bright\\.",
+        "defeatLine": "Never let go of the light\\.",
+        "idle": true,
+        "portalSeconds": 0,
+        "progress": false,
+        "waypoints": [],
+        "counterLine": "",
+        "countFrom": [],
+        "counterMax": 0,
+        "readyText": "",
+        "readyLine": "",
+        "menuName": "",
+        "downLine": ""
+      },
+      "drops": [
+        {
+          "item": "Heraldic Heelguards",
+          "model": "telos:armour/heavy/boots/ut-heelguards",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Luminous Flame",
+          "model": "telos:weapon/sceptre/ut-luminous",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Last Stand",
+          "model": "telos:ability/trap/ut-last",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "reaper",
+      "label": "Reaper",
+      "zone": "Shadowlands",
+      "dungeon": "",
+      "icon": "telos:material/boss/reaper",
+      "spawns": [
+        {
+          "x": 22,
+          "y": -47,
+          "z": 323
+        }
+      ],
+      "plate": "Fallen Reaper",
+      "barHashes": [
+        -1370654995
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "tracker": {
+        "playerCall": "We never knew what fate had in store for us, (?<player>.+)\\. And yet, dead men tell no tales\\.",
+        "spawnLine": "The spectres watch closely\\.",
+        "defeatLine": "So we shall persist in spirit\\.",
+        "idle": true,
+        "portalSeconds": 0,
+        "progress": false,
+        "waypoints": [],
+        "counterLine": "",
+        "countFrom": [],
+        "counterMax": 0,
+        "readyText": "",
+        "readyLine": "",
+        "menuName": "",
+        "downLine": ""
+      },
+      "drops": [
+        {
+          "item": "Soulless Shoes",
+          "model": "telos:armour/magical/boots/ut-soulless",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Chalice Of Rot",
+          "model": "telos:ability/poison/ut-rot",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Reaper's Vest",
+          "model": "telos:armour/light/chestplate/ut-reaper",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "defender",
+      "label": "Defender",
+      "zone": "Shadowlands",
+      "dungeon": "",
+      "icon": "telos:material/boss/defender",
+      "spawns": [
+        {
+          "x": 65,
+          "y": -51,
+          "z": 64
+        }
+      ],
+      "plate": "",
+      "barHashes": [
+        -1370654034
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "tracker": {
+        "playerCall": "I stood for honor, but honor was my undoing (?<player>.+)!",
+        "spawnLine": "\\.\\.\\.",
+        "defeatLine": "",
+        "idle": false,
+        "portalSeconds": 0,
+        "progress": false,
+        "waypoints": [],
+        "counterLine": "",
+        "countFrom": [],
+        "counterMax": 0,
+        "readyText": "",
+        "readyLine": "",
+        "menuName": "",
+        "downLine": ""
+      },
+      "drops": [
+        {
+          "item": "Shrouded Shield",
+          "model": "telos:ability/shield/ut-shrouded",
+          "rate": 0.8,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Phantasmic Greaves",
+          "model": "telos:armour/heavy/leggings/ut-phantasmic",
+          "rate": 0.8,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Afterburner",
+          "model": "telos:ability/cloak/ut-fire",
+          "rate": 0.8,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "claus",
+      "label": "Claus",
+      "zone": "",
+      "dungeon": "",
+      "icon": "telos:material/boss/claus",
+      "spawns": [
+        {
+          "x": 10,
+          "y": 222,
+          "z": -122
+        }
+      ],
+      "plate": "",
+      "barHashes": [
+        -1048713371
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "tracker": {
+        "playerCall": "The only sleighing happening here is YOU, (?<player>.+)!",
+        "spawnLine": "",
+        "defeatLine": "",
+        "idle": false,
+        "portalSeconds": 0,
+        "progress": false,
+        "waypoints": [],
+        "counterLine": "",
+        "countFrom": [],
+        "counterMax": 0,
+        "readyText": "",
+        "readyLine": "",
+        "menuName": "",
+        "downLine": ""
+      },
+      "drops": []
+    },
+    {
+      "id": "eddie",
+      "label": "Eddie",
+      "zone": "",
+      "dungeon": "Skull Cavern",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        -167372549
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Blunder Bow",
+          "model": "telos:weapon/bow/ut-blunder",
+          "rate": 33.0,
+          "tier": "irradiated",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Scripture Of Lost Treasure",
+          "model": "telos:ability/scripture/ut-treasure",
+          "rate": 33.0,
+          "tier": "irradiated",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Slime Archer",
+          "model": "telos:pet/skull_cavern",
+          "rate": 2.0,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Golden Stallion",
+          "model": "telos:mount/skull_cavern",
+          "rate": 2.0,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "zhum",
+      "label": "Zhum",
+      "zone": "",
+      "dungeon": "Thornwood Wargrove",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        -1381648356
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Asteroid Staff",
+          "model": "telos:weapon/staff/ut-asteroid",
+          "rate": 33.0,
+          "tier": "irradiated",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Ayahuasca Flask",
+          "model": "telos:ability/poison/ut-flask",
+          "rate": 33.0,
+          "tier": "irradiated",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Wartorn Sandals",
+          "model": "telos:armour/light/boots/ut-wartorn",
+          "rate": 33.0,
+          "tier": "irradiated",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Thornwood Druid",
+          "model": "telos:pet/thornwood_wargrove",
+          "rate": 2.0,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Timberbeast",
+          "model": "telos:mount/thornwood_wargrove",
+          "rate": 2.0,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "drayruk",
+      "label": "Drayruk",
+      "zone": "",
+      "dungeon": "Goblin Lair",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        -1659173216
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Titanium Cleaver",
+          "model": "telos:weapon/sword/ut-cleaver",
+          "rate": 33.0,
+          "tier": "irradiated",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Drayruk's Battle Greaves",
+          "model": "telos:armour/heavy/leggings/ut-drayruk",
+          "rate": 33.0,
+          "tier": "irradiated",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Arrowstorm Trap",
+          "model": "telos:ability/trap/ut-arrowstorm",
+          "rate": 33.0,
+          "tier": "irradiated",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Shamanoid",
+          "model": "telos:pet/goblin_lair",
+          "rate": 2.0,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Gobblehop",
+          "model": "telos:mount/goblin_lair",
+          "rate": 2.0,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "miraj",
+      "label": "Miraj",
+      "zone": "",
+      "dungeon": "Desert Temple",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        -973820290
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Sceptre Of Thorns",
+          "model": "telos:weapon/sceptre/ut-thorns",
+          "rate": 33.0,
+          "tier": "irradiated",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Sandstone Emblem",
+          "model": "telos:ability/emblem/ut-sandstone",
+          "rate": 33.0,
+          "tier": "irradiated",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Lost Cleric",
+          "model": "telos:pet/desert_temple",
+          "rate": 2.0,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Grumbleglob",
+          "model": "telos:mount/desert_temple",
+          "rate": 2.0,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "khufu",
+      "label": "Khufu",
+      "zone": "",
+      "dungeon": "Tomb Of Shadows",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        230865898
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Khufu's Skull",
+          "model": "telos:ability/skull/ut-khufu",
+          "rate": 33.0,
+          "tier": "irradiated",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Veil Of Shadows",
+          "model": "telos:ability/cloak/ut-shadows",
+          "rate": 33.0,
+          "tier": "irradiated",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Hood Of Stealth",
+          "model": "telos:armour/magical/helmet/ut-stealth",
+          "rate": 33.0,
+          "tier": "irradiated",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Khufy",
+          "model": "telos:pet/tomb_of_shadows",
+          "rate": 2.0,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Shadow Scorpid",
+          "model": "telos:mount/tomb_of_shadows",
+          "rate": 2.0,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "choji",
+      "label": "Choji",
+      "zone": "",
+      "dungeon": "Sakura Shrine",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        -167370627
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Kendo Stick",
+          "model": "telos:weapon/katana/ut-kendo",
+          "rate": 33.0,
+          "tier": "irradiated",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Choji's Tunic",
+          "model": "telos:armour/light/chestplate/ut-tunic",
+          "rate": 33.0,
+          "tier": "irradiated",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Yin Yang",
+          "model": "telos:pet/sakura_shrine",
+          "rate": 2.0,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Zenpanda",
+          "model": "telos:mount/sakura_shrine",
+          "rate": 2.0,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "flora",
+      "label": "Flora",
+      "zone": "",
+      "dungeon": "Secluded Woodland",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        291455870
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Flora Boots",
+          "model": "telos:armour/magical/boots/ut-flora",
+          "rate": 33.0,
+          "tier": "irradiated",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Cross Grass Dagger",
+          "model": "telos:weapon/dagger/ut-grass",
+          "rate": 33.0,
+          "tier": "irradiated",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Overgrown Orb",
+          "model": "telos:ability/orb/ut-overgrown",
+          "rate": 33.0,
+          "tier": "irradiated",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Undead Ent",
+          "model": "telos:pet/secluded_woodland",
+          "rate": 2.0,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Thornscale",
+          "model": "telos:mount/secluded_woodland",
+          "rate": 2.0,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "malfas",
+      "label": "Malfas",
+      "zone": "",
+      "dungeon": "Abyss Of Demons",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        -1019671711
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Demonic Blade",
+          "model": "telos:weapon/sword/ut-demonic",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Demonic Dagger",
+          "model": "telos:weapon/dagger/ut-demonic",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Magma Infused Skull",
+          "model": "telos:ability/skull/ut-magma",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Blazey",
+          "model": "telos:pet/abyss_of_demons",
+          "rate": 1.0,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Magma Runner",
+          "model": "telos:mount/abyss_of_demons",
+          "rate": 1.0,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "heptavius",
+      "label": "Heptavius",
+      "zone": "",
+      "dungeon": "Undead Lair",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        -1659169372
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Doom Katana",
+          "model": "telos:weapon/katana/ut-doom",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Doom Bow",
+          "model": "telos:weapon/bow/ut-doom",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Hat Of Lost Souls",
+          "model": "telos:armour/light/helmet/ut-soul",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Dark Knight",
+          "model": "telos:pet/undead_lair",
+          "rate": 1.0,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Necrofox",
+          "model": "telos:mount/undead_lair",
+          "rate": 1.0,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "arcticcolossus",
+      "label": "Arctic Colossus",
+      "zone": "",
+      "dungeon": "Ice Cave",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        -1659167450
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Frozen Star",
+          "model": "telos:ability/star/ut-frozen",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Frostspark Scripture",
+          "model": "telos:ability/scripture/ut-frostspark",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Frozen Jewel",
+          "model": "telos:ability/jewel/ut-frozen",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Ice Penguin",
+          "model": "telos:pet/ice_cave",
+          "rate": 1.0,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Frostfang",
+          "model": "telos:mount/ice_cave",
+          "rate": 1.0,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "oog",
+      "label": "Oog",
+      "zone": "",
+      "dungeon": "Dwarven Frostkeep",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        -1659168411
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Dwarven Kunai",
+          "model": "telos:ability/kunai/ut-dwarven",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Dwarven Emblem",
+          "model": "telos:ability/emblem/ut-dwarven",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Dwarven Cloak",
+          "model": "telos:ability/cloak/ut-dwarven",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Mini Dwarf",
+          "model": "telos:pet/dwarven_frostkeep",
+          "rate": 1.0,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Glacial Runner",
+          "model": "telos:mount/dwarven_frostkeep",
+          "rate": 1.0,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "magnus",
+      "label": "Magnus",
+      "zone": "",
+      "dungeon": "Treasure Cave",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        -1659166489
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Lightning Bow",
+          "model": "telos:weapon/bow/ut-lightning",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Lightning Chaps",
+          "model": "telos:armour/light/leggings/ut-lightning",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Lightning Sabatons",
+          "model": "telos:armour/heavy/boots/ut-lightning",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Golden Martial",
+          "model": "telos:pet/treasure_cave",
+          "rate": 1.0,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Midas Construct",
+          "model": "telos:mount/treasure_cave",
+          "rate": 1.0,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "pyro",
+      "label": "Pyro",
+      "zone": "",
+      "dungeon": "Depths Of Purgatory",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        -1253198526
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Orb Of Torment",
+          "model": "telos:ability/orb/ut-torment",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Bomb Of Torment",
+          "model": "telos:ability/bomb/ut-torment",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Chestplate Of Torment",
+          "model": "telos:armour/heavy/chestplate/ut-torment",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Pyroc",
+          "model": "telos:pet/purgatory",
+          "rate": 1.0,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Hydroscorch",
+          "model": "telos:mount/purgatory",
+          "rate": 1.0,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "thalor",
+      "label": "Thalor",
+      "zone": "",
+      "dungeon": "Frozen Ruins",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        -1621485232
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Shield Of Glacial Reflection",
+          "model": "telos:ability/shield/ut-reflection",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Frost Leggings",
+          "model": "telos:armour/magical/leggings/ut-frost",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Glacial Bomb",
+          "model": "telos:ability/bomb/ut-glacial",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Thaily",
+          "model": "telos:pet/frozen_ruins",
+          "rate": 1.0,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Winterbeast",
+          "model": "telos:mount/frozen_ruins",
+          "rate": 1.0,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "ashenclaw",
+      "label": "Ashenclaw",
+      "zone": "",
+      "dungeon": "Kobold's Den",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        -167373510
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Emberheart Staff",
+          "model": "telos:weapon/staff/ut-emberheart",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Venomfang Serum",
+          "model": "telos:ability/poison/ut-venomfang",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Lizardskin Spellcoat",
+          "model": "telos:armour/magical/chestplate/ut-lizardskin",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Blade",
+          "model": "telos:pet/kobolds_den",
+          "rate": 1.0,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Fireclaw",
+          "model": "telos:mount/kobolds_den",
+          "rate": 1.0,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "corvack",
+      "label": "Corvack",
+      "zone": "",
+      "dungeon": "Corvus Crypt",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        832610318
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Corvus Sceptre",
+          "model": "telos:weapon/sceptre/ut-corvus",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Corvus Trap",
+          "model": "telos:ability/trap/ut-corvus",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Corvack's Mask",
+          "model": "telos:armour/heavy/helmet/ut-corvack",
+          "rate": 10.0,
+          "tier": "gilded",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Dark Alchemist",
+          "model": "telos:pet/corvus_crypt",
+          "rate": 1.0,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Shadowclaw",
+          "model": "telos:mount/corvus_crypt",
+          "rate": 1.0,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "omnipotent",
+      "label": "Omnipotent",
+      "zone": "",
+      "dungeon": "Omnipotent's Citadel",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        -1254007688
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Sceptre Of Gloom",
+          "model": "telos:weapon/sceptre/ut-gloom",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Omnipotent Robe",
+          "model": "telos:armour/magical/chestplate/ut-omnipotent",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Omnipotent Leggings",
+          "model": "telos:armour/magical/leggings/ut-omnipotent",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Void Hat",
+          "model": "telos:armour/light/helmet/ut-void",
+          "rate": 1.3,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [
+            "Cursed Bowsman",
+            "Cursed Swordsman"
+          ],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Black Hole Singularity",
+          "model": "telos:ability/trap/ut-blackhole",
+          "rate": 0.8,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Mini Archmage",
+          "model": "telos:pet/omnipotents_citadel",
+          "rate": 0.4,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Etherrealmare",
+          "model": "telos:mount/omnipotents_citadel",
+          "rate": 0.4,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "prismara",
+      "label": "Prismara",
+      "zone": "",
+      "dungeon": "Fungal Cavern",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        -708336010
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Crystal Trap",
+          "model": "telos:ability/trap/ut-crystal",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Crystal Shield",
+          "model": "telos:ability/shield/ut-crystal",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Crystal Boots",
+          "model": "telos:armour/magical/boots/ut-fungal",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Amethyst Wormpiercer",
+          "model": "telos:weapon/bow/ut-amethyst",
+          "rate": 0.8,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Minobi",
+          "model": "telos:pet/fungal_cavern",
+          "rate": 0.4,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Mycohawk",
+          "model": "telos:mount/fungal_cavern",
+          "rate": 0.4,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "thalassar",
+      "label": "Thalassar",
+      "zone": "",
+      "dungeon": "Corsair's Conductorium",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        -1621744702
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Spirit Dagger",
+          "model": "telos:weapon/dagger/ut-spirit",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Ethereal Longbow",
+          "model": "telos:weapon/bow/ut-ethereal",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Spectral Armour",
+          "model": "telos:armour/light/chestplate/ut-spectral",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Oceanic Torrent",
+          "model": "telos:ability/shield/ut-torrent",
+          "rate": 0.8,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Mini Illusionist",
+          "model": "telos:pet/corsairs_conductorium",
+          "rate": 0.4,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Spectral Steed",
+          "model": "telos:mount/corsairs_conductorium",
+          "rate": 0.4,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "kurvaros",
+      "label": "Kurvaros",
+      "zone": "",
+      "dungeon": "Anubis Lair",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        -342534076
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Mechanical Cutlass",
+          "model": "telos:weapon/sword/ut-cutlass",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Black Hole Sandals",
+          "model": "telos:armour/light/boots/ut-blackhole",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Voltaic Bomb",
+          "model": "telos:ability/bomb/ut-voltaic",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Cloak Of Ionised Darkness",
+          "model": "telos:ability/cloak/ut-darkness",
+          "rate": 0.8,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Beast Master",
+          "model": "telos:pet/anubis_lair",
+          "rate": 0.4,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Necrowyrm",
+          "model": "telos:mount/anubis_lair",
+          "rate": 0.4,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "malthar",
+      "label": "Malthar",
+      "zone": "",
+      "dungeon": "Tartarus",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        1420701227
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Cinder Reach",
+          "model": "telos:weapon/bow/ut-cinder",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Cinder Scripture",
+          "model": "telos:ability/scripture/ut-cinder",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Scorchscale Leggings",
+          "model": "telos:armour/light/leggings/ut-scorchscale",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Tartalink",
+          "model": "telos:pet/tartarus",
+          "rate": 0.4,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Emberaptor",
+          "model": "telos:mount/tartarus",
+          "rate": 0.4,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "silex",
+      "label": "Silex",
+      "zone": "",
+      "dungeon": "Cultist's Hideout",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        -1643392642
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Soulrend Ravager",
+          "model": "telos:weapon/katana/ut-soulrend",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Staff Of Unholy Sacrifice",
+          "model": "telos:weapon/staff/ut-unholy",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Hood Of The Cultist",
+          "model": "telos:armour/magical/helmet/ut-cultist",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Souls Of The Cult",
+          "model": "telos:ability/jewel/ut-souls",
+          "rate": 0.8,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Lil' Monk",
+          "model": "telos:pet/cultists_hideout",
+          "rate": 0.2,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Dusk Manticultist",
+          "model": "telos:mount/cultists_hideout",
+          "rate": 0.2,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "loa",
+      "label": "Loa",
+      "zone": "",
+      "dungeon": "Illarius' Hideout",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        -1382454635
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Blossom Blade",
+          "model": "telos:weapon/katana/ut-blossom",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Dilapidated Scripture",
+          "model": "telos:ability/scripture/ut-dilapidated",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Greatwood Greaves",
+          "model": "telos:armour/heavy/leggings/ut-greatwood",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Wild Wisps",
+          "model": "telos:ability/jewel/ut-wisp",
+          "rate": 1.8,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [
+            "Dyerftum Overlord"
+          ],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Cranium Terrarium",
+          "model": "telos:ability/skull/ut-terrarium",
+          "rate": 0.8,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Elder Ent",
+          "model": "telos:pet/illarius_hideout",
+          "rate": 0.2,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Woodland Mantibane",
+          "model": "telos:mount/illarius_hideout",
+          "rate": 0.2,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "darkchampion",
+      "label": "Dark Champion",
+      "zone": "",
+      "dungeon": "Raphael's Castle",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        2131893865
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Singed Star",
+          "model": "telos:ability/star/ut-singed",
+          "rate": 2.5,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [
+            "Castle Goliath"
+          ],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Dark Guardian Sword",
+          "model": "telos:weapon/sword/ut-guardian",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Slow Touch Orb",
+          "model": "telos:ability/orb/ut-slow",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Corrupted Chaps",
+          "model": "telos:armour/light/leggings/ut-corrupted",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "raphael",
+      "label": "Raphael",
+      "zone": "",
+      "dungeon": "Raphael's Chamber",
+      "icon": "telos:material/pet/onyx",
+      "spawns": [
+        {
+          "x": -15,
+          "y": 243,
+          "z": 88
+        }
+      ],
+      "plate": "",
+      "barHashes": [
+        254038329
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "tracker": {
+        "playerCall": "",
+        "spawnLine": "",
+        "defeatLine": "",
+        "idle": false,
+        "portalSeconds": 60,
+        "progress": true,
+        "waypoints": [],
+        "counterLine": "",
+        "countFrom": [],
+        "counterMax": 8,
+        "readyText": "",
+        "readyLine": "",
+        "menuName": "",
+        "downLine": ""
+      },
+      "drops": [
+        {
+          "item": "Crimson Sourcestone",
+          "model": "telos:misc/sourcestone",
+          "rate": 1.0,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Exaltling",
+          "model": "telos:pet/onyx",
+          "rate": 0.2,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Celestial Serpent",
+          "model": "telos:mount/onyx",
+          "rate": 0.2,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Wrathguard",
+          "model": "telos:armour/heavy/chestplate/ut-onyx",
+          "rate": 0.1,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Retribution",
+          "model": "telos:weapon/sword/ut-onyx",
+          "rate": 0.1,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Bloodstrider",
+          "model": "telos:armour/light/leggings/ut-onyx",
+          "rate": 0.1,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Malice",
+          "model": "telos:weapon/dagger/ut-onyx",
+          "rate": 0.1,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Reikon",
+          "model": "telos:weapon/katana/ut-onyx",
+          "rate": 0.1,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Rueforge",
+          "model": "telos:armour/magical/boots/ut-onyx",
+          "rate": 0.1,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Martyr",
+          "model": "telos:weapon/staff/ut-onyx",
+          "rate": 0.1,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Rapture",
+          "model": "telos:weapon/bow/ut-onyx",
+          "rate": 0.1,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Calamity",
+          "model": "telos:weapon/sceptre/ut-onyx",
+          "rate": 0.1,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "valerion",
+      "label": "Valerion",
+      "zone": "",
+      "dungeon": "Rustborn Kingdom: Part I",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        -132746136
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Valerion's Poniard",
+          "model": "telos:weapon/dagger/ut-poniard",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Valerion's Bane",
+          "model": "telos:weapon/katana/ut-bane",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Custodian's Visor",
+          "model": "telos:armour/light/helmet/ut-sentinel",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Chrysalis Of Light",
+          "model": "telos:armour/heavy/chestplate/ut-chrysalis",
+          "rate": 0.08,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [
+            "Guardian Of Light"
+          ],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "nebula",
+      "label": "Nebula",
+      "zone": "",
+      "dungeon": "Rustborn Kingdom: Part II",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        -829226362
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Nebula's Battleaxe",
+          "model": "telos:weapon/sword/ut-battleaxe",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Dusk Weaver",
+          "model": "telos:weapon/sceptre/ut-dusk",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Archon's Glare",
+          "model": "telos:armour/magical/helmet/ut-mage",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "ophanim",
+      "label": "Ophanim",
+      "zone": "",
+      "dungeon": "Rustborn Kingdom: Part III",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        -132585649
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Final Destination",
+          "model": "telos:weapon/staff/ut-destination",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Oracle's End",
+          "model": "telos:weapon/bow/ut-oracle",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Crown Of Ethereal Radiance",
+          "model": "telos:armour/heavy/helmet/ut-crown",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Lumine",
+          "model": "telos:pet/shatters",
+          "rate": 0.2,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Astralflare",
+          "model": "telos:mount/shatters",
+          "rate": 0.2,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "trueophan",
+      "label": "True Ophan",
+      "zone": "",
+      "dungeon": "Dawn Of Creation",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        -132915272
+      ],
+      "areas": [],
+      "pityItems": [
+        "The Pendant of Sin"
+      ],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Valerion's Poniard",
+          "model": "telos:weapon/dagger/ut-poniard",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Valerion's Bane",
+          "model": "telos:weapon/katana/ut-bane",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Custodian's Visor",
+          "model": "telos:armour/light/helmet/ut-sentinel",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Nebula's Battleaxe",
+          "model": "telos:weapon/sword/ut-battleaxe",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Dusk Weaver",
+          "model": "telos:weapon/sceptre/ut-dusk",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Archon's Glare",
+          "model": "telos:armour/magical/helmet/ut-mage",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Final Destination",
+          "model": "telos:weapon/staff/ut-destination",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Oracle's End",
+          "model": "telos:weapon/bow/ut-oracle",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Crown Of Ethereal Radiance",
+          "model": "telos:armour/heavy/helmet/ut-crown",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "The Pendant of Sin",
+          "model": "telos:misc/pendant",
+          "rate": 0.6,
+          "tier": "unholy",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Lumine",
+          "model": "telos:pet/shatters",
+          "rate": 0.2,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Astralflare",
+          "model": "telos:mount/shatters",
+          "rate": 0.2,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "aetheris",
+      "label": "Aetheris",
+      "zone": "",
+      "dungeon": "Aurora Sanctum",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        -828991878
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Light's Pull",
+          "model": "telos:ability/bomb/ut-light",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Dagger Of Dissonance",
+          "model": "telos:weapon/dagger/ut-dissonance",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Heaven's Augmentation",
+          "model": "telos:ability/emblem/ut-heaven",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Sun's Blessing",
+          "model": "telos:ability/scripture/ut-blessing",
+          "rate": 0.8,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Radle",
+          "model": "telos:pet/aurora_sanctum",
+          "rate": 0.2,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Glowscale",
+          "model": "telos:mount/aurora_sanctum",
+          "rate": 0.2,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "solarflare",
+      "label": "Solarflare",
+      "zone": "",
+      "dungeon": "Aviary",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        1824190226
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Aerial Staff",
+          "model": "telos:weapon/staff/ut-aerial",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Orb Of Purity",
+          "model": "telos:ability/orb/ut-purity",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Phoenix Plate",
+          "model": "telos:armour/heavy/chestplate/ut-phoenix",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Resurgence",
+          "model": "telos:ability/star/ut-resurgence",
+          "rate": 0.8,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Dragon Warrior",
+          "model": "telos:pet/aviary",
+          "rate": 0.2,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Sunflare",
+          "model": "telos:mount/aviary",
+          "rate": 0.2,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "apostle",
+      "label": "Apostle",
+      "zone": "",
+      "dungeon": "Neo Eden",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        -1329808852
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Se'arah",
+          "model": "telos:weapon/bow/ut-searah",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Category Six",
+          "model": "telos:weapon/dagger/ut-six",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Leggings Of False Glory",
+          "model": "telos:armour/magical/leggings/ut-glory",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "hierophant",
+      "label": "Hierophant",
+      "zone": "",
+      "dungeon": "Neo Eden",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        -1329807891
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Prominence",
+          "model": "telos:weapon/sword/ut-prominence",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Flames Of Pentecost",
+          "model": "telos:weapon/staff/ut-pentecost",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Dauntless Inferno",
+          "model": "telos:armour/heavy/boots/ut-inferno",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "cherubim",
+      "label": "Cherubim",
+      "zone": "",
+      "dungeon": "Neo Eden",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        -132588532
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Serpent's Soul",
+          "model": "telos:armour/light/boots/ut-serpents",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": [
+            "has defeated the edenic warriors in the edenic barracks battle room",
+            "has solved the edenic light puzzle"
+          ]
+        },
+        {
+          "item": "Fractured Firmament",
+          "model": "telos:weapon/sceptre/ut-firmament",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Nachash Of The First Lie",
+          "model": "telos:weapon/katana/ut-nachash",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Forbidden Fleece",
+          "model": "telos:armour/light/chestplate/ut-forbidden",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Charm of Blasphemy",
+          "model": "telos:misc/blasphemy",
+          "rate": 0.6,
+          "tier": "unholy",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Cheracube",
+          "model": "telos:pet/neo_eden",
+          "rate": 0.2,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Ezekyros",
+          "model": "telos:mount/neo_eden",
+          "rate": 0.2,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "kairos",
+      "label": "Kairos",
+      "zone": "",
+      "dungeon": "Midnight Stronghold",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        290925398
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Hollow Sabatons",
+          "model": "telos:armour/heavy/boots/ut-hollow",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Kairos Heart",
+          "model": "telos:ability/scripture/ut-heart",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Abyssal Wraps",
+          "model": "telos:armour/magical/leggings/ut-abyssal",
+          "rate": 2.0,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Umbrador Cap",
+          "model": "telos:armour/light/helmet/ut-umbrador",
+          "rate": 1.3,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [
+            "Keeper Of Dusk"
+          ],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Mantle Of The Last Dusk",
+          "model": "telos:armour/magical/chestplate/ut-dusk",
+          "rate": 0.8,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Night Riser",
+          "model": "telos:pet/midnight_stronghold",
+          "rate": 0.4,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Phantommare",
+          "model": "telos:mount/midnight_stronghold",
+          "rate": 0.4,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "oblivion",
+      "label": "Oblivion",
+      "zone": "",
+      "dungeon": "Valley Of The Lost",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        -77383762
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Eternal Maw",
+          "model": "telos:misc/maw",
+          "rate": 1.0,
+          "tier": "voidbound",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Plan B",
+          "model": "telos:ability/star/ut-plan",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "All For One",
+          "model": "telos:ability/scripture/ut-one",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Desperado",
+          "model": "telos:ability/bomb/ut-desperado",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Gemalof",
+          "model": "telos:pet/valley_of_the_lost",
+          "rate": 0.2,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Yamalof",
+          "model": "telos:mount/valley_of_the_lost",
+          "rate": 0.2,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "voidedomnipotent",
+      "label": "Voided Omnipotent",
+      "zone": "",
+      "dungeon": "Tenebris",
+      "icon": "telos:material/boss/tenebris_portal",
+      "spawns": [
+        {
+          "x": -99365,
+          "y": 144,
+          "z": -99660
+        }
+      ],
+      "plate": "",
+      "barHashes": [
+        -1253581965
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "tracker": {
+        "playerCall": "",
+        "spawnLine": "",
+        "defeatLine": "",
+        "idle": false,
+        "portalSeconds": 60,
+        "progress": false,
+        "waypoints": [],
+        "counterLine": "\\((?<n>\\d+)/(?<max>\\d+)\\) Void Crystals shattered",
+        "countFrom": [],
+        "counterMax": 0,
+        "readyText": "Open",
+        "readyLine": "",
+        "menuName": "Tenebris Portal",
+        "downLine": "A portal to Tenebris has opened in .+"
+      },
+      "drops": [
+        {
+          "item": "Fractured Nihility",
+          "model": "telos:misc/nihility",
+          "rate": 1.0,
+          "tier": "voidbound",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Event Horizon",
+          "model": "telos:ability/orb/ut-horizon",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Oblivion's Reach",
+          "model": "telos:ability/emblem/ut-oblivion",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Shadow Silk",
+          "model": "telos:armour/magical/leggings/ut-shadow",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Shadow Chirp",
+          "model": "telos:pet/tenebris",
+          "rate": 0.2,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Dreadspire Drake",
+          "model": "telos:mount/tenebris",
+          "rate": 0.2,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "sylvaris",
+      "label": "Sylvaris",
+      "zone": "",
+      "dungeon": "Dreadwood Thicket",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        230903377
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Decaying Sollerets",
+          "model": "telos:armour/heavy/boots/ut-decaying",
+          "rate": 2,
+          "tier": "royal",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": [
+            "has completed the * room"
+          ]
+        },
+        {
+          "item": "Usnea",
+          "model": "telos:ability/skull/ut-usnea",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Nature's Gift",
+          "model": "telos:armour/light/boots/ut-nature",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Spiritbloom Gown",
+          "model": "telos:armour/magical/chestplate/ut-spiritbloom",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Mosslight",
+          "model": "telos:pet/dreadwood_thicket",
+          "rate": 0.2,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Vinegleam",
+          "model": "telos:mount/dreadwood_thicket",
+          "rate": 0.2,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "unrest",
+      "label": "Unrest",
+      "zone": "",
+      "dungeon": "Resounding Ruins",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        1301379752
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Sonic Doom",
+          "model": "telos:weapon/sword/ut-doom",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Echolurkator",
+          "model": "telos:weapon/staff/ut-echo",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Spinestone",
+          "model": "telos:ability/jewel/ut-spinestone",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Legion",
+          "model": "telos:pet/resounding_ruins",
+          "rate": 0.2,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Echoraptor",
+          "model": "telos:mount/resounding_ruins",
+          "rate": 0.2,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "deimos",
+      "label": "Deimos",
+      "zone": "",
+      "dungeon": "Celestial's Province",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": []
+    },
+    {
+      "id": "asmodeus",
+      "label": "Asmodeus",
+      "zone": "",
+      "dungeon": "Celestial's Province",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        -1622067598
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Repentance",
+          "model": "telos:armour/magical/boots/ut-repentance",
+          "rate": 0.25,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [
+            "Deimos"
+          ],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Visage Of The Night",
+          "model": "telos:ability/emblem/ut-visage",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Baphomet's Bomb",
+          "model": "telos:ability/bomb/ut-baphomet",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Blood Of The Heretics",
+          "model": "telos:ability/poison/ut-heretics",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "seraphim",
+      "label": "Seraphim",
+      "zone": "",
+      "dungeon": "Celestial's Province",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        -1643406096
+      ],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Feathers Of The Seraph",
+          "model": "telos:ability/kunai/ut-feathers",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Seraph's Essence",
+          "model": "telos:ability/orb/ut-essence",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Empyrean Epitome",
+          "model": "telos:ability/skull/ut-epitome",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Thanatos",
+          "model": "telos:pet/celestials_province",
+          "rate": 0.2,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Seraphix",
+          "model": "telos:mount/celestials_province",
+          "rate": 0.2,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    },
+    {
+      "id": "trueseraph",
+      "label": "True Seraph",
+      "zone": "",
+      "dungeon": "Seraph's Domain",
+      "icon": "",
+      "spawns": [],
+      "plate": "",
+      "barHashes": [
+        -1643245609
+      ],
+      "areas": [],
+      "pityItems": [
+        "The Holy Cross"
+      ],
+      "plateKill": false,
+      "killTexts": [],
+      "drops": [
+        {
+          "item": "Visage Of The Night",
+          "model": "telos:ability/emblem/ut-visage",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Baphomet's Bomb",
+          "model": "telos:ability/bomb/ut-baphomet",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Blood Of The Heretics",
+          "model": "telos:ability/poison/ut-heretics",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Feathers Of The Seraph",
+          "model": "telos:ability/kunai/ut-feathers",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Seraph's Essence",
+          "model": "telos:ability/orb/ut-essence",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Empyrean Epitome",
+          "model": "telos:ability/skull/ut-epitome",
+          "rate": 0.6,
+          "tier": "bloodshot",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "The Holy Cross",
+          "model": "telos:misc/cross",
+          "rate": 0.6,
+          "tier": "unholy",
+          "type": "",
+          "canBeShiny": true,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Thanatos",
+          "model": "telos:pet/celestials_province",
+          "rate": 0.2,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        },
+        {
+          "item": "Seraphix",
+          "model": "telos:mount/celestials_province",
+          "rate": 0.2,
+          "tier": "",
+          "type": "",
+          "canBeShiny": false,
+          "sourceMobs": [],
+          "sourcePuzzles": []
+        }
+      ]
+    }
+  ]
+}
