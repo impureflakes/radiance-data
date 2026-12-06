@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 1,
+  "dataVersion": 2,
   "defaultPortalSeconds": 30,
   "skip": [],
   "emptyRegions": [
@@ -22,7 +22,7 @@
       "label": "Brakk",
       "zone": "",
       "dungeon": "",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [
         {
           "x": 701,
@@ -84,7 +84,7 @@
       "label": "Grimleaf",
       "zone": "",
       "dungeon": "",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [
         {
           "x": -292,
@@ -146,7 +146,7 @@
       "label": "Hellmesh",
       "zone": "",
       "dungeon": "",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [
         {
           "x": 222,
@@ -195,7 +195,7 @@
       "label": "Nocs",
       "zone": "",
       "dungeon": "",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [
         {
           "x": -60,
@@ -242,7 +242,7 @@
       "label": "Gravesbane",
       "zone": "",
       "dungeon": "",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [
         {
           "x": 108,
@@ -1105,7 +1105,7 @@
       "label": "Luna",
       "zone": "Radiant Isles",
       "dungeon": "",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [
         {
           "x": 100408,
@@ -1162,7 +1162,7 @@
       "label": "Aurehog",
       "zone": "Radiant Isles",
       "dungeon": "",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [
         {
           "x": 100101,
@@ -1350,7 +1350,7 @@
       "label": "Oozul",
       "zone": "",
       "dungeon": "",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [
         {
           "x": -424,
@@ -1394,7 +1394,7 @@
       "label": "Vudu",
       "zone": "",
       "dungeon": "",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [],
@@ -1749,7 +1749,7 @@
       "label": "Eddie",
       "zone": "",
       "dungeon": "Skull Cavern",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -1807,7 +1807,7 @@
       "label": "Zhum",
       "zone": "",
       "dungeon": "Thornwood Wargrove",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -1875,7 +1875,7 @@
       "label": "Drayruk",
       "zone": "",
       "dungeon": "Goblin Lair",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -1943,7 +1943,7 @@
       "label": "Miraj",
       "zone": "",
       "dungeon": "Desert Temple",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -2001,7 +2001,7 @@
       "label": "Khufu",
       "zone": "",
       "dungeon": "Tomb Of Shadows",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -2069,7 +2069,7 @@
       "label": "Choji",
       "zone": "",
       "dungeon": "Sakura Shrine",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -2127,7 +2127,7 @@
       "label": "Flora",
       "zone": "",
       "dungeon": "Secluded Woodland",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -2195,7 +2195,7 @@
       "label": "Malfas",
       "zone": "",
       "dungeon": "Abyss Of Demons",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -2263,7 +2263,7 @@
       "label": "Heptavius",
       "zone": "",
       "dungeon": "Undead Lair",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -2331,7 +2331,7 @@
       "label": "Arctic Colossus",
       "zone": "",
       "dungeon": "Ice Cave",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -2399,7 +2399,7 @@
       "label": "Oog",
       "zone": "",
       "dungeon": "Dwarven Frostkeep",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -2467,7 +2467,7 @@
       "label": "Magnus",
       "zone": "",
       "dungeon": "Treasure Cave",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -2535,7 +2535,7 @@
       "label": "Pyro",
       "zone": "",
       "dungeon": "Depths Of Purgatory",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -2603,7 +2603,7 @@
       "label": "Thalor",
       "zone": "",
       "dungeon": "Frozen Ruins",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -2671,7 +2671,7 @@
       "label": "Ashenclaw",
       "zone": "",
       "dungeon": "Kobold's Den",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -2739,7 +2739,7 @@
       "label": "Corvack",
       "zone": "",
       "dungeon": "Corvus Crypt",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -2807,7 +2807,7 @@
       "label": "Omnipotent",
       "zone": "",
       "dungeon": "Omnipotent's Citadel",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -2898,7 +2898,7 @@
       "label": "Prismara",
       "zone": "",
       "dungeon": "Fungal Cavern",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -2976,7 +2976,7 @@
       "label": "Thalassar",
       "zone": "",
       "dungeon": "Corsair's Conductorium",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -3054,7 +3054,7 @@
       "label": "Kurvaros",
       "zone": "",
       "dungeon": "Anubis Lair",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -3132,7 +3132,7 @@
       "label": "Malthar",
       "zone": "",
       "dungeon": "Tartarus",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -3200,7 +3200,7 @@
       "label": "Silex",
       "zone": "",
       "dungeon": "Cultist's Hideout",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -3278,7 +3278,7 @@
       "label": "Loa",
       "zone": "",
       "dungeon": "Illarius' Hideout",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -3368,7 +3368,7 @@
       "label": "Dark Champion",
       "zone": "",
       "dungeon": "Raphael's Castle",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -3588,7 +3588,7 @@
       "label": "Valerion",
       "zone": "",
       "dungeon": "Rustborn Kingdom: Part I",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -3648,7 +3648,7 @@
       "label": "Nebula",
       "zone": "",
       "dungeon": "Rustborn Kingdom: Part II",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -3696,7 +3696,7 @@
       "label": "Ophanim",
       "zone": "",
       "dungeon": "Rustborn Kingdom: Part III",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -3764,7 +3764,7 @@
       "label": "True Ophan",
       "zone": "",
       "dungeon": "Dawn Of Creation",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -3904,7 +3904,7 @@
       "label": "Aetheris",
       "zone": "",
       "dungeon": "Aurora Sanctum",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -3982,7 +3982,7 @@
       "label": "Solarflare",
       "zone": "",
       "dungeon": "Aviary",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -4060,7 +4060,7 @@
       "label": "Apostle",
       "zone": "",
       "dungeon": "Neo Eden",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -4108,7 +4108,7 @@
       "label": "Hierophant",
       "zone": "",
       "dungeon": "Neo Eden",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -4156,7 +4156,7 @@
       "label": "Cherubim",
       "zone": "",
       "dungeon": "Neo Eden",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -4247,7 +4247,7 @@
       "label": "Kairos",
       "zone": "",
       "dungeon": "Midnight Stronghold",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -4337,7 +4337,7 @@
       "label": "Oblivion",
       "zone": "",
       "dungeon": "Valley Of The Lost",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -4515,7 +4515,7 @@
       "label": "Sylvaris",
       "zone": "",
       "dungeon": "Dreadwood Thicket",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -4595,7 +4595,7 @@
       "label": "Unrest",
       "zone": "",
       "dungeon": "Resounding Ruins",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -4663,7 +4663,7 @@
       "label": "Deimos",
       "zone": "",
       "dungeon": "Celestial's Province",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [],
@@ -4678,7 +4678,7 @@
       "label": "Asmodeus",
       "zone": "",
       "dungeon": "Celestial's Province",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -4738,7 +4738,7 @@
       "label": "Seraphim",
       "zone": "",
       "dungeon": "Celestial's Province",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -4806,7 +4806,7 @@
       "label": "True Seraph",
       "zone": "",
       "dungeon": "Seraph's Domain",
-      "icon": "",
+      "icon": "telos:material/boss/anubis",
       "spawns": [],
       "plate": "",
       "barHashes": [
@@ -4910,6 +4910,43 @@
           "sourcePuzzles": []
         }
       ]
+    },
+    {
+      "id": "freddy",
+      "label": "Freddy",
+      "zone": "",
+      "dungeon": "",
+      "icon": "telos:material/boss/freddy",
+      "spawns": [
+        {
+          "x": -136,
+          "y": 214,
+          "z": 653
+        }
+      ],
+      "plate": "",
+      "barHashes": [],
+      "areas": [],
+      "pityItems": [],
+      "plateKill": false,
+      "killTexts": [],
+      "tracker": {
+        "playerCall": "^\\[Freddy] YOU WILL NOT BE SPARED! YOU WILL NOT BE SAVED, (?<player>.+)!",
+        "spawnLine": "",
+        "defeatLine": "",
+        "idle": false,
+        "portalSeconds": 0,
+        "progress": false,
+        "waypoints": [],
+        "counterLine": "",
+        "countFrom": [],
+        "counterMax": 0,
+        "readyText": "",
+        "readyLine": "",
+        "menuName": "",
+        "downLine": ""
+      },
+      "drops": []
     }
   ]
 }
