@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": 1,
+  "entries": [
+    {
+      "area": "Shadowlands",
+      "zones": [
+        { "boss": "HERALD", "axis": "z", "max": -360 },
+        { "boss": "REAPER", "axis": "z", "min": 500 },
+        { "boss": "WARDEN", "axis": "x", "max": -400 }
+      ],
+      "nearest": ["DEFENDER", "REAPER", "WARDEN", "HERALD"]
+    },
+    {
+      "area": "Rustborn Kingdom",
+      "context": ["VALERION", "NEBULA", "OPHANIM"],
+      "pool": ["VALERION", "NEBULA", "OPHANIM"],
+      "dungeon": "RUSTBORN_KINGDOM"
+    },
+    {
+      "area": "Celestial's Province",
+      "context": ["ASMODEUS", "SERAPHIM"],
+      "pool": ["ASMODEUS", "SERAPHIM"],
+      "dungeon": "CELESTIALS_PROVINCE"
+    },
+    {
+      "area": "Neo Eden",
+      "pool": ["HIEROPHANT", "APOSTLE", "CHERUBIM"],
+      "dungeon": "NEO_EDEN"
+    },
+    {
+      "area": "Dawn of Creation",
+      "context": ["TRUE_OPHAN"]
+    },
+    {
+      "area": "Seraph's Domain",
+      "context": ["TRUE_SERAPH"]
+    }
+  ]
+}
