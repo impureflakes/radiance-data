@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": 1,
+  "entries": [
+    {
+      "id": "IRRADIATED",
+      "label": "IRRADIATED",
+      "textColor": "#FF15CD15",
+      "hoverColor": "#FF15CD15",
+      "checkerColor": "#FF15CD15",
+      "indicatorColor": "#189506",
+      "gradientFrom": "#FF189506",
+      "gradientTo": "#FF15CD15",
+      "icon": "\uD814\uDF19"
+    },
+    {
+      "id": "GILDED",
+      "label": "GILDED",
+      "textColor": "#FFDF5320",
+      "hoverColor": "#FFDF5320",
+      "checkerColor": "#FFDF5320",
+      "indicatorColor": "#B93F12",
+      "gradientFrom": "#FFB93F12",
+      "gradientTo": "#FFDF5320",
+      "icon": "\uD818\uDCF1"
+    },
+    {
+      "id": "ROYAL",
+      "label": "ROYAL",
+      "textColor": "#FFAA00AA",
+      "hoverColor": "#FFAA00AA",
+      "checkerColor": "#FFAA00AA",
+      "indicatorColor": "#7D1775",
+      "gradientFrom": "#FF7D1775",
+      "gradientTo": "#FFAA00AA",
+      "icon": "\uD814\uDF1B"
+    },
+    {
+      "id": "BLOODSHOT",
+      "label": "BLOODSHOT",
+      "textColor": "#FFAA0000",
+      "hoverColor": "#FFAA0000",
+      "checkerColor": "#FFAA0000",
+      "indicatorColor": "#9D0000",
+      "gradientFrom": "#FF9D0000",
+      "gradientTo": "#FFFF1A1A",
+      "icon": "\uD814\uDF1C"
+    },
+    {
+      "id": "VOIDBOUND",
+      "label": "VOIDBOUND",
+      "textColor": "#FF8D15F0",
+      "hoverColor": "#FF8D15F0",
+      "checkerColor": "#FF8D15F0",
+      "indicatorColor": "#8D15F0",
+      "gradientFrom": "#FF8D15F0",
+      "gradientTo": "#FFBE74FB",
+      "icon": "\uD818\uDE35"
+    },
+    {
+      "id": "UNHOLY",
+      "label": "UNHOLY",
+      "textColor": "#FFBFBFBF",
+      "hoverColor": "#FFBFBFBF",
+      "checkerColor": "#FFBFBFBF",
+      "indicatorColor": "#5D6069",
+      "gradientFrom": "#FF5D6069",
+      "gradientTo": "#FFDCE8D5",
+      "icon": "\uD815\uDC66"
+    },
+    {
+      "id": "COMPANION",
+      "label": "COMPANION",
+      "textColor": "#FFFFAA00",
+      "hoverColor": "#FFFFAA00",
+      "checkerColor": "#FFFFAA00",
+      "indicatorColor": "#AE9000",
+      "gradientFrom": "#FFAE9000",
+      "gradientTo": "#FFFFAA00",
+      "icon": "\uD814\uDF1A"
+    },
+    {
+      "id": "SHINY",
+      "label": "SHINY",
+      "textColor": "#FF00FFFF",
+      "hoverColor": "#FF00FFFF",
+      "checkerColor": "#FFAAAAAA",
+      "indicatorColor": "#00FFFF",
+      "gradientFrom": "#FFDBE7FE",
+      "gradientTo": "#FFA199D5",
+      "icon": "\uD818\uDE80"
+    }
+  ]
+}
