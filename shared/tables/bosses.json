@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 2,
+  "dataVersion": 3,
   "defaultPortalSeconds": 30,
   "skip": [],
   "emptyRegions": [
@@ -4910,43 +4910,6 @@
           "sourcePuzzles": []
         }
       ]
-    },
-    {
-      "id": "freddy",
-      "label": "Freddy",
-      "zone": "",
-      "dungeon": "",
-      "icon": "telos:material/boss/freddy",
-      "spawns": [
-        {
-          "x": -136,
-          "y": 214,
-          "z": 653
-        }
-      ],
-      "plate": "",
-      "barHashes": [],
-      "areas": [],
-      "pityItems": [],
-      "plateKill": false,
-      "killTexts": [],
-      "tracker": {
-        "playerCall": "^\\[Freddy] YOU WILL NOT BE SPARED! YOU WILL NOT BE SAVED, (?<player>.+)!",
-        "spawnLine": "",
-        "defeatLine": "",
-        "idle": false,
-        "portalSeconds": 0,
-        "progress": false,
-        "waypoints": [],
-        "counterLine": "",
-        "countFrom": [],
-        "counterMax": 0,
-        "readyText": "",
-        "readyLine": "",
-        "menuName": "",
-        "downLine": ""
-      },
-      "drops": []
     }
   ]
 }
