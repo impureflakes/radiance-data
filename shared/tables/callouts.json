@@ -1,0 +1,252 @@
+{
+  "portals": {
+    "SKULL_CAVERN": "Skull Cavern",
+    "THORNWOOD_WARGROVE": "Thornwood Wargrove",
+    "GOBLIN_LAIR": "Goblin Lair",
+    "DESERT_TEMPLE": "Desert Temple",
+    "TOMB_OF_SHADOWS": "Tomb of Shadows",
+    "SAKURA_SHRINE": "Sakura Shrine",
+    "SECLUDED_WOODLAND": "Secluded Woodland",
+    "ABYSS_OF_DEMONS": "Abyss of Demons",
+    "UNDEAD_LAIR": "Undead Lair",
+    "ICE_CAVE": "Ice Cave",
+    "DWARVEN_FROSTKEEP": "Dwarven Frostkeep",
+    "TREASURE_CAVE": "Treasure Cave",
+    "DEPTHS_OF_PURGATORY": "Depths of Purgatory",
+    "FROZEN_RUINS": "Frozen Ruins",
+    "KOBOLDS_DEN": "Kobold's Den",
+    "OMNIPOTENTS_CITADEL": "Omnipotent's Citadel",
+    "FUNGAL_CAVERN": "Fungal Cavern",
+    "CORSAIRS_CONDUCTORIUM": "Corsair's Conductorium",
+    "FREDDYS_PIZZERIA": "Freddy's Pizzeria",
+    "CHRONOS": "Chronos",
+    "ANUBIS_LAIR": "Anubis Lair",
+    "TARTARUS": "Tartarus",
+    "CULTISTS_HIDEOUT": "Cultist's Hideout",
+    "ILLARIUS_HIDEOUT": "Illarius' Hideout",
+    "AURORA_SANCTUM": "Aurora Sanctum",
+    "AVIARY": "The Aviary",
+    "ONYXS_CASTLE": "Raphael's Castle",
+    "SHATTERS": "Rustborn Kingdom",
+    "DREADWOOD_THICKET": "Dreadwood Thicket",
+    "RESOUNDING_RUINS": "Resounding Ruins",
+    "CELESTIALS_PROVINCE": "Celestial's Province",
+    "ONYXS_CASTLE2": "Raphael's Chamber",
+    "SHATTERS2": "Rustborn Kingdom Part 2",
+    "SHATTERS3": "Rustborn Kingdom Part 3",
+    "TENEBRIS": "Tenebris",
+    "HARDMODE_CELESTIALS_PROVINCE_LOCK": "Seraph's Domain (Locked)",
+    "HARDMODE_CELESTIALS_PROVINCE": "Seraph's Domain",
+    "HARDMODE_SHATTERS_LOCK": "Dawn of Creation (Locked)",
+    "HARDMODE_SHATTERS": "Dawn of Creation",
+    "VOID": "Void",
+    "PEAKS_OF_PURGATORY": "Peaks of Purgatory",
+    "NEO_EDEN": "Neo Eden",
+    "MIDNIGHT_STRONGHOLD": "Midnight Stronghold",
+    "VALLEY_OF_THE_LOST": "Valley of the Lost"
+  },
+  "phases": [
+    {
+      "bosses": [
+        "Ophanim",
+        "True Ophan"
+      ],
+      "stages": [
+        {
+          "from": 86,
+          "name": "First Phase"
+        },
+        {
+          "from": 61,
+          "name": "Walls/Eyeballs"
+        },
+        {
+          "from": 41,
+          "name": "Clock"
+        },
+        {
+          "from": 16,
+          "name": "Wheel/America"
+        },
+        {
+          "from": 0,
+          "name": "Grid"
+        }
+      ]
+    },
+    {
+      "bosses": [
+        "Asmodeus"
+      ],
+      "stages": [
+        {
+          "from": 76,
+          "name": "First Phase"
+        },
+        {
+          "from": 51,
+          "name": "Second Phase"
+        },
+        {
+          "from": 21,
+          "name": "Third Phase"
+        },
+        {
+          "from": 0,
+          "name": "Fourth Phase"
+        }
+      ]
+    },
+    {
+      "bosses": [
+        "Seraphim",
+        "True Seraph"
+      ],
+      "stages": [
+        {
+          "from": 82,
+          "name": "First Phase"
+        },
+        {
+          "from": 80,
+          "name": "Chicken"
+        },
+        {
+          "from": 52,
+          "name": "Slow Beams/Dance"
+        },
+        {
+          "from": 50,
+          "name": "QR Code"
+        },
+        {
+          "from": 21,
+          "name": "Fast Beams/Rain"
+        },
+        {
+          "from": 0,
+          "name": "Desperation"
+        }
+      ]
+    },
+    {
+      "bosses": [
+        "Voided Omnipotent"
+      ],
+      "stages": [
+        {
+          "from": 100,
+          "name": "Unchaining"
+        },
+        {
+          "from": 86,
+          "name": "Second Phase"
+        },
+        {
+          "from": 66,
+          "name": "Chase"
+        },
+        {
+          "from": 31,
+          "name": "Snakes/Pillars/Black Holes"
+        },
+        {
+          "from": 16,
+          "name": "Bells"
+        },
+        {
+          "from": 0,
+          "name": "Desperation"
+        }
+      ]
+    },
+    {
+      "bosses": [
+        "Raphael"
+      ],
+      "stages": [
+        {
+          "from": 77,
+          "name": "First Phase"
+        },
+        {
+          "from": 75,
+          "name": "Memorise"
+        },
+        {
+          "from": 52,
+          "name": "Swords/Beams"
+        },
+        {
+          "from": 50,
+          "name": "Bell"
+        },
+        {
+          "from": 16,
+          "name": "Dash/Denmark/Tridents"
+        },
+        {
+          "from": 0,
+          "name": "Desperation"
+        }
+      ]
+    },
+    {
+      "bosses": [
+        "Sylvaris"
+      ],
+      "stages": [
+        {
+          "from": 76,
+          "name": "First Phase"
+        },
+        {
+          "from": 51,
+          "name": "Shulker"
+        },
+        {
+          "from": 26,
+          "name": "Third Phase"
+        },
+        {
+          "from": 0,
+          "name": "Arrows"
+        }
+      ]
+    }
+  ],
+  "bars": {
+    "Apostle": {
+      "from": 50
+    },
+    "Hierophant": {
+      "from": 50
+    }
+  },
+  "duos": [
+    {
+      "name": "Apostle & Hierophant",
+      "bosses": [
+        "Apostle",
+        "Hierophant"
+      ]
+    }
+  ],
+  "cooldown": {
+    "seconds": 15,
+    "hpChangedSeconds": 10,
+    "hpStep": 10
+  },
+  "portalRigs": [
+    {
+      "key": "VALLEY_OF_THE_LOST",
+      "label": "Valley of the Lost",
+      "display": "VOID",
+      "folder": "WALL_OF_FLESH_PORTAL_SPAWNER"
+    }
+  ],
+  "unmodelledPortal": {
+    "area": "Radiant Isles",
+    "portal": "NEO_EDEN"
+  }
+}

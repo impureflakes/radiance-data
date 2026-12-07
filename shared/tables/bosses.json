@@ -1359,6 +1359,9 @@
         }
       ],
       "plate": "",
+      "barHashes": [
+        -1907114029
+      ],
       "areas": [],
       "pityItems": [],
       "plateKill": false,
