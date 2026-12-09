@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "entries": {
     "a906ebd2-d576-43df-b01f-b555ccade48d": {
       "name": "lyzawa",
@@ -55,6 +55,12 @@
       "prefix": "§r§k§#04203D!§r§#07335F[§#0B4A8FJ§#2463A3o§#3C7CB8l§#5594CCl§#6DADE0y§r§#0A4180]§k§#062A4D!§r",
       "nameGradient": "§#0B4A8Fm§#1B5B9De§#2C6BAA_§#3C7CB87§#4C8CC55§#5D9DD3O§#6DADE0N",
       "chatColor": "#6DADE0"
+    },
+    "4a6eb88f-f940-4386-8191-e66f822ade04": {
+      "name": "SDice",
+      "prefix": "§r§k§#00077F!§r§#000DFF[§#000DFFD§#002CD5u§#004BABm§#006A81b§#008957a§#00A82Ds§#00C703s§r§#00C703]§k§#006302!§r",
+      "nameGradient": "§#000DFFS§#003CC0D§#006A81i§#009942c§#00C703e",
+      "chatColor": "#00C703"
     }
   }
 }
