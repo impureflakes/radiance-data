@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "entries": {
     "a906ebd2-d576-43df-b01f-b555ccade48d": {
       "name": "lyzawa",
@@ -46,7 +46,7 @@
     },
     "472dff22-1229-4566-80e2-ea8420d4fd40": {
       "name": "vitalityblud67",
-      "prefix": "§r§k§#1B3A0C!§r§#2A5214[§#8DC63FP§#7AB437i§#66A230g§#538F28g§#3F7D20y§#5F9F35]§k§#3D7524!§r",
+      "prefix": "§r§k§#1B3A0C!§r§#2A5214[§#8DC63FP§#7DB739i§#6EA933g§#5E9A2Cl§#4F8C26e§#3F7D20t§#5F9F35]§k§#3D7524!§r",
       "nameGradient": "§#8DC63Fv§#87C03Di§#81BB3At§#7BB538a§#75B035l§#6FAA33i§#69A431t§#639F2Ey§#5D992Cb§#57932Al§#518E27u§#4B8825d§#4583226§#3F7D207",
       "chatColor": "#B9DE85"
     },
